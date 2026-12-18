@@ -1,0 +1,34 @@
+# Build outputs & CMake artifacts
+build/
+out/
+dist/
+.vs/
+.vscode/
+CMakeUserPresets.json
+
+# Third-party dependencies (cloned separately under extern/)
+extern/
+
+# Generated showcase media & screenshots
+covers/
+previews/
+
+# Compiled binaries, symbols, archives & logs
+*.dll
+*.pdb
+*.lib
+*.exp
+*.ilk
+*.obj
+*.exe
+*.zip
+*.7z
+*.log
+*.user
+*.tmp
+*.bak
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

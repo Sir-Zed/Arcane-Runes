@@ -1,0 +1,18 @@
+{
+  "name": "arcane-runes",
+  "version-semver": "1.0.0",
+  "dependencies": [
+    "directxmath",
+    "directxtk",
+    "nlohmann-json",
+    "rapidcsv",
+    {
+      "name": "spdlog",
+      "default-features": false,
+      "features": [
+        "wchar"
+      ]
+    },
+    "xbyak"
+  ]
+}
